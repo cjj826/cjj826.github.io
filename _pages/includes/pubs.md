@@ -13,7 +13,7 @@
 
 GLM-V Team
 
-Technical Report
+**Technical Report**
 
 [**Paper**](https://arxiv.org/abs/2507.01006) | [**Code**](https://github.com/zai-org/GLM-V)
 </div>
