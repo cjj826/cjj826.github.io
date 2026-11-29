@@ -6,6 +6,19 @@
 
 # ✍️ Publications
 
+<div class='paper-box'><div class='paper-box-image'><div><div class="badge">Technical Report</div><img src='images/glm-v.png' alt="glm" width="100%"></div></div>
+<div class='paper-box-text' markdown="1">
+
+[GLM-4.5 V and GLM-4.1 V-thinking: towards versatile multimodal reasoning with scalable reinforcement learning](https://arxiv.org/abs/2507.01006)
+
+GLM-V Team
+
+Technical Report
+
+[**Paper**](https://arxiv.org/abs/2507.01006) | [**Code**](https://github.com/zai-org/GLM-V)
+</div>
+</div>
+
 <div class='paper-box'><div class='paper-box-image'><div><div class="badge">EMNLP 2026 Main</div><img src='images/longjudgebench.png' alt="longjudgebench" width="100%"></div></div>
 <div class='paper-box-text' markdown="1">
 
