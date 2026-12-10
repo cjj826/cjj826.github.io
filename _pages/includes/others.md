@@ -2,7 +2,8 @@
 
 # 🏆 Honors and Awards
 
-- 2026 Tsinghua University Special Scholarship Finalist.
+- 2026 Shimo Zhong Scholarship (highest student honor in the Department of Computer Science and Technology, Tsinghua University) Finalist.
+- 2026 Tsinghua University Special Scholarship (highest student honor at Tsinghua University) Finalist.
 - 2026 China National Scholarship.
 - 2026 Siebel Scholarship. Awarded to only five students in China each year.
 - 2025 Tsinghua University Comprehensive Scholarship: First Prize, 1/63.
