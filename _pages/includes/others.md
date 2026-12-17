@@ -3,15 +3,15 @@
 # 🏆 Honors and Awards
 
 - 2026 [Jiang Nanxiang](https://baike.baidu.com/item/%E8%92%8B%E5%8D%97%E7%BF%94/2008070) Scholarship (a major honor at Tsinghua University).
-- 2026 Shimo Zhong Scholarship (highest student honor in the Department of Computer Science and Technology, Tsinghua University) Finalist.
+- 2026 [Shimo Zhong](https://baike.baidu.com/item/%E9%92%9F%E5%A3%AB%E6%A8%A1/5734075) Scholarship (highest student honor in the Department of Computer Science and Technology, Tsinghua University) Finalist.
 - 2026 Tsinghua University Special Scholarship (highest student honor at Tsinghua University) Finalist.
 - 2026 China National Scholarship.
-- 2026 Siebel Scholarship. Awarded to only five students in China each year.
-- 2025 Tsinghua University Comprehensive Scholarship: First Prize, 1/63.
+- 2026 [Siebel Scholarship](https://en.wikipedia.org/wiki/Siebel_Scholars). Awarded to only five students in China each year.
+- 2025 Tsinghua University Comprehensive Scholarship (Huawei Scholarship): First Prize, 1/63.
 - 2025 Outstanding Communist Youth League Member of Tsinghua University.
 - 2024 Excellent Graduate of Beijing.
 - 2023 Special Award of Xiaomi Scholarship.
-- 2023 Highest Undergraduate Honor Shen Yuan Medal.
+- 2023 Highest Undergraduate Honor [Shen Yuan Medal](https://baike.baidu.com/item/%E6%B2%88%E5%85%83%E5%A5%96%E7%AB%A0/67617383).
 - 2023 Mathematical Contest in Modeling: Meritorious Winner.
 - 2022 China Undergraduate Mathematical Contest in Modeling: First Prize of Beijing.
 - 2022 China National Scholarship.
