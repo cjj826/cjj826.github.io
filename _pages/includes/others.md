@@ -2,6 +2,7 @@
 
 # 🏆 Honors and Awards
 
+- 2026 [Jiang Nanxiang](https://baike.baidu.com/item/%E8%92%8B%E5%8D%97%E7%BF%94/2008070) Scholarship (a major honor at Tsinghua University).
 - 2026 Shimo Zhong Scholarship (highest student honor in the Department of Computer Science and Technology, Tsinghua University) Finalist.
 - 2026 Tsinghua University Special Scholarship (highest student honor at Tsinghua University) Finalist.
 - 2026 China National Scholarship.
