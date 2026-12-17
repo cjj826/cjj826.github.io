@@ -3,7 +3,7 @@
 # 🏆 Honors and Awards
 
 - 2026 [Jiang Nanxiang](https://baike.baidu.com/item/%E8%92%8B%E5%8D%97%E7%BF%94/2008070) Scholarship (a major honor at Tsinghua University).
-- 2026 [Shimo Zhong](https://baike.baidu.com/item/%E9%92%9F%E5%A3%AB%E6%A8%A1/5734075) Scholarship (highest student honor in the Department of Computer Science and Technology, Tsinghua University) Finalist.
+- 2026 [Zhong Shimo](https://baike.baidu.com/item/%E9%92%9F%E5%A3%AB%E6%A8%A1/5734075) Scholarship (highest student honor in the Department of Computer Science and Technology, Tsinghua University) Finalist.
 - 2026 Tsinghua University Special Scholarship (highest student honor at Tsinghua University) Finalist.
 - 2026 China National Scholarship.
 - 2026 [Siebel Scholarship](https://en.wikipedia.org/wiki/Siebel_Scholars). Awarded to only five students in China each year.
